@@ -1,0 +1,372 @@
+{
+  "formato": "larptoshop-proyecto",
+  "version": 5,
+  "ancho": 16,
+  "alto": 12,
+  "activa": 1,
+  "capas": [
+    {
+      "nombre": "Base",
+      "x": 0,
+      "y": 0,
+      "visible": true,
+      "opacidad": 1,
+      "bloqueada": false,
+      "modo": "normal",
+      "imagen": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAMCAYAAABr5z2BAAAAF0lEQVR4nGOQs8n7TwlmGDVg1IDhYQAA8QZVUJ0DbrkAAAAASUVORK5CYII=",
+      "mascaraVectorial": {
+        "trazado": [
+          {
+            "anclas": [
+              {
+                "x": 2,
+                "y": 2
+              },
+              {
+                "x": 14,
+                "y": 2
+              },
+              {
+                "x": 14,
+                "y": 10
+              },
+              {
+                "x": 2,
+                "y": 10
+              }
+            ],
+            "cerrado": true,
+            "op": "unir"
+          },
+          {
+            "anclas": [
+              {
+                "x": 6,
+                "y": 4,
+                "sal": {
+                  "x": 7,
+                  "y": 3
+                }
+              },
+              {
+                "x": 10,
+                "y": 6,
+                "ent": {
+                  "x": 10,
+                  "y": 4
+                },
+                "suave": true
+              },
+              {
+                "x": 6,
+                "y": 8
+              }
+            ],
+            "cerrado": true,
+            "op": "restar"
+          }
+        ],
+        "activa": true
+      }
+    },
+    {
+      "nombre": "Forma",
+      "x": 0,
+      "y": 0,
+      "visible": true,
+      "opacidad": 1,
+      "bloqueada": false,
+      "modo": "normal",
+      "imagen": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAMCAYAAABr5z2BAAAAF0lEQVR4nGOQs8n7TwlmGDVg1IDhYQAA8QZVUJ0DbrkAAAAASUVORK5CYII=",
+      "recorte": true,
+      "forma": {
+        "trazado": [
+          {
+            "anclas": [
+              {
+                "x": 2,
+                "y": 2
+              },
+              {
+                "x": 14,
+                "y": 2
+              },
+              {
+                "x": 14,
+                "y": 10
+              },
+              {
+                "x": 2,
+                "y": 10
+              }
+            ],
+            "cerrado": true,
+            "op": "unir"
+          },
+          {
+            "anclas": [
+              {
+                "x": 6,
+                "y": 4,
+                "sal": {
+                  "x": 7,
+                  "y": 3
+                }
+              },
+              {
+                "x": 10,
+                "y": 6,
+                "ent": {
+                  "x": 10,
+                  "y": 4
+                },
+                "suave": true
+              },
+              {
+                "x": 6,
+                "y": 8
+              }
+            ],
+            "cerrado": true,
+            "op": "restar"
+          }
+        ],
+        "relleno": {
+          "tipo": "color",
+          "color": "#3366cc"
+        },
+        "contorno": {
+          "color": "#ffffff",
+          "grosor": 2,
+          "posicion": "exterior",
+          "guiones": "guiones",
+          "remate": "round",
+          "union": "bevel"
+        }
+      }
+    },
+    {
+      "nombre": "Degradado",
+      "x": 0,
+      "y": 0,
+      "visible": true,
+      "opacidad": 1,
+      "bloqueada": false,
+      "modo": "normal",
+      "imagen": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAMCAYAAABr5z2BAAAAF0lEQVR4nGOQs8n7TwlmGDVg1IDhYQAA8QZVUJ0DbrkAAAAASUVORK5CYII=",
+      "forma": {
+        "trazado": [
+          {
+            "anclas": [
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 9,
+                "y": 1
+              },
+              {
+                "x": 9,
+                "y": 7
+              },
+              {
+                "x": 1,
+                "y": 7
+              }
+            ],
+            "cerrado": true
+          }
+        ],
+        "relleno": {
+          "tipo": "degradado",
+          "forma": "radial",
+          "angulo": 45,
+          "degradado": {
+            "nombre": "Prueba",
+            "colores": [
+              {
+                "pos": 0,
+                "color": "#000000"
+              },
+              {
+                "pos": 1,
+                "color": "#ffffff"
+              }
+            ],
+            "opacidades": [
+              {
+                "pos": 0,
+                "alfa": 1
+              },
+              {
+                "pos": 1,
+                "alfa": 0.5
+              }
+            ]
+          }
+        },
+        "contorno": null,
+        "figura": {
+          "tipo": "rectangulo",
+          "caja": {
+            "x": 1,
+            "y": 1,
+            "ancho": 8,
+            "alto": 6
+          },
+          "radios": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "nombre": "Motivo",
+      "x": 0,
+      "y": 0,
+      "visible": true,
+      "opacidad": 1,
+      "bloqueada": false,
+      "modo": "normal",
+      "imagen": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAMCAYAAABr5z2BAAAAF0lEQVR4nGOQs8n7TwlmGDVg1IDhYQAA8QZVUJ0DbrkAAAAASUVORK5CYII=",
+      "forma": {
+        "trazado": [
+          {
+            "anclas": [
+              {
+                "x": 2,
+                "y": 2
+              },
+              {
+                "x": 14,
+                "y": 2
+              },
+              {
+                "x": 14,
+                "y": 10
+              },
+              {
+                "x": 2,
+                "y": 10
+              }
+            ],
+            "cerrado": true,
+            "op": "unir"
+          },
+          {
+            "anclas": [
+              {
+                "x": 6,
+                "y": 4,
+                "sal": {
+                  "x": 7,
+                  "y": 3
+                }
+              },
+              {
+                "x": 10,
+                "y": 6,
+                "ent": {
+                  "x": 10,
+                  "y": 4
+                },
+                "suave": true
+              },
+              {
+                "x": 6,
+                "y": 8
+              }
+            ],
+            "cerrado": true,
+            "op": "restar"
+          }
+        ],
+        "relleno": {
+          "tipo": "motivo",
+          "nombre": "Puntos",
+          "imagen": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAGCAYAAAD+Bd/7AAAAE0lEQVR4nGP4cELjPz7MMBQUAABaGYnRlXcU3AAAAABJRU5ErkJggg=="
+        },
+        "contorno": null
+      }
+    }
+  ],
+  "trazados": [
+    {
+      "nombre": "Trazado 1",
+      "trazado": [
+        {
+          "anclas": [
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 14,
+              "y": 2
+            },
+            {
+              "x": 14,
+              "y": 10
+            },
+            {
+              "x": 2,
+              "y": 10
+            }
+          ],
+          "cerrado": true,
+          "op": "unir"
+        },
+        {
+          "anclas": [
+            {
+              "x": 6,
+              "y": 4,
+              "sal": {
+                "x": 7,
+                "y": 3
+              }
+            },
+            {
+              "x": 10,
+              "y": 6,
+              "ent": {
+                "x": 10,
+                "y": 4
+              },
+              "suave": true
+            },
+            {
+              "x": 6,
+              "y": 8
+            }
+          ],
+          "cerrado": true,
+          "op": "restar"
+        }
+      ]
+    },
+    {
+      "nombre": "Trazado en uso",
+      "trazado": [
+        {
+          "anclas": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 5
+            }
+          ],
+          "cerrado": false
+        }
+      ],
+      "enUso": true
+    }
+  ]
+}

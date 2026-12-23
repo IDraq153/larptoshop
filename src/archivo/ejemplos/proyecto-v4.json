@@ -1,0 +1,97 @@
+{
+  "formato": "larptoshop-proyecto",
+  "version": 4,
+  "ancho": 16,
+  "alto": 12,
+  "activa": 1,
+  "capas": [
+    {
+      "nombre": "Fondo",
+      "x": 0,
+      "y": 0,
+      "visible": true,
+      "opacidad": 1,
+      "bloqueada": true,
+      "modo": "normal",
+      "imagen": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAMCAYAAABr5z2BAAAAF0lEQVR4nGOQs8n7TwlmGDVg1IDhYQAA8QZVUJ0DbrkAAAAASUVORK5CYII=",
+      "padre": 2
+    },
+    {
+      "nombre": "Cuadro",
+      "x": 4,
+      "y": 3,
+      "visible": true,
+      "opacidad": 0.5,
+      "bloqueada": false,
+      "modo": "multiply",
+      "mascara": {
+        "x": 0,
+        "y": 0,
+        "activa": true,
+        "fondo": 0,
+        "imagen": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAMCAYAAABr5z2BAAAAF0lEQVR4nGP4Txgw4MMMowaMGjA8DAAAiNqdf79T5O0AAAAASUVORK5CYII="
+      },
+      "imagen": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAGCAYAAAD+Bd/7AAAAE0lEQVR4nGP4cELjPz7MMBQUAABaGYnRlXcU3AAAAABJRU5ErkJggg==",
+      "padre": 2,
+      "texto": {
+        "contenido": "Hola mundo",
+        "fuente": "Arial, sans-serif",
+        "tamano": 24,
+        "color": "#112233",
+        "negrita": false,
+        "cursiva": true,
+        "vertical": true,
+        "alineacion": "justificada",
+        "interlineado": 30,
+        "espaciado": 50,
+        "escalaH": 80,
+        "subrayado": true,
+        "tachado": false,
+        "caja": {
+          "ancho": 10,
+          "alto": 8
+        }
+      }
+    },
+    {
+      "nombre": "Grupo",
+      "x": 0,
+      "y": 0,
+      "visible": true,
+      "opacidad": 1,
+      "bloqueada": false,
+      "modo": "normal",
+      "tipo": "grupo",
+      "pasar": true,
+      "plegado": false
+    },
+    {
+      "nombre": "Invertir",
+      "x": 0,
+      "y": 0,
+      "visible": true,
+      "opacidad": 1,
+      "bloqueada": false,
+      "modo": "normal",
+      "tipo": "ajuste",
+      "ajuste": {
+        "filtro": "invertir",
+        "parametros": {
+          "intensidad": 100
+        }
+      }
+    }
+  ],
+  "guias": [
+    {
+      "eje": "v",
+      "posicion": 5
+    }
+  ],
+  "selecciones": [
+    {
+      "nombre": "Todo",
+      "imagen": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAMCAYAAABr5z2BAAAAF0lEQVR4nGOQs8n7TwlmGDVg1IDhYQAA8QZVUJ0DbrkAAAAASUVORK5CYII="
+    }
+  ]
+}
